@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | School ERP</title>
+    <link rel="stylesheet" href="../CSS/student-registration.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="registration-page">
+
+    <header class="page-header">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div>
+                <h2>School ERP</h2>
+                <p>Smart Education Management</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="login-link">
+            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+            Already have an account? Login
+        </a>
+    </header>
+
+    <main class="registration-container">
+
+        <div class="form-heading">
+            <div>
+                <h1>Student Registration</h1>
+                <p>Fill in the information below to create your student account.</p>
+            </div>
+            <span class="required-note">* Required fields</span>
+        </div>
+
+        <form id="registrationForm" novalidate>
+
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <div>
+                        <h3>School Information</h3>
+                        <p>Select the school where you want to register.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="schoolName">Select School <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <select id="schoolName" name="schoolName" required>
+                                <option value="">Select Your School</option>
+                                <option value="school-1">School 1 - Demo</option>
+                                <option value="school-2">School 2 - Demo</option>
+                                <option value="school-3">School 3 - Demo</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <div>
+                        <h3>Student Information</h3>
+                        <p>Enter your personal and academic details.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="studentName">Full Name <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="studentName" name="studentName" placeholder="Enter full name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dateOfBirth">Date of Birth <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-people-group"></i>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="className">Class <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-book-open"></i>
+                            <select id="className" name="className" required>
+                                <option value="">Select Class</option>
+                                <option>Playgroup</option>
+                                <option>Nursery</option>
+                                <option>Prep</option>
+                                <option>Class 1</option>
+                                <option>Class 2</option>
+                                <option>Class 3</option>
+                                <option>Class 4</option>
+                                <option>Class 5</option>
+                                <option>Class 6</option>
+                                <option>Class 7</option>
+                                <option>Class 8</option>
+                                <option>Class 9</option>
+                                <option>Class 10</option>
+                                <option>Class 11</option>
+                                <option>Class 12</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="section">Section <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <select id="section" name="section" required>
+                                <option value="">Select Section</option>
+                                <option value="A">Section A</option>
+                                <option value="B">Section B</option>
+                                <option value="C">Section C</option>
+                                <option value="D">Section D</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentCnic">Student B-Form / CNIC <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-id-card"></i>
+                            <input type="text" id="studentCnic" name="studentCnic" placeholder="13 digit number" maxlength="13" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentPhone">Phone Number <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="studentPhone" name="studentPhone" placeholder="03XXXXXXXXX" maxlength="11" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentAddress">Home Address <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <input type="text" id="studentAddress" name="studentAddress" placeholder="Enter complete address" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="studentPhoto">Student Photo</label>
+                        <div class="upload-box">
+                            <i class="fa-solid fa-camera"></i>
+                            <div>
+                                <input type="file" id="studentPhoto" name="studentPhoto" accept="image/png,image/jpeg">
+                                <p>Upload JPG or PNG (Maximum 2MB)</p>
+                            </div>
+                            <img id="photoPreview" alt="Student photo preview" hidden>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-people-roof"></i>
+                    </div>
+                    <div>
+                        <h3>Parent / Guardian Information</h3>
+                        <p>Enter parent or guardian contact details.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fatherName">Father Name <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="fatherName" name="fatherName" placeholder="Enter father name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motherName">Mother Name <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="motherName" name="motherName" placeholder="Enter mother name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guardianPhone">Guardian Phone <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="guardianPhone" name="guardianPhone" placeholder="03XXXXXXXXX" maxlength="11" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="parentEmail">Parent Email <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="parentEmail" name="parentEmail" placeholder="Enter email address" required>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="form-card">
+
+                <div class="section-heading">
+                    <div class="section-icon">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <div>
+                        <h3>Account Information</h3>
+                        <p>Create your login details for the student portal.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="username">Username <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="username" name="username" placeholder="Create username" minlength="4" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accountEmail">Login Email <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="accountEmail" name="accountEmail" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="Create password" minlength="8" required>
+                            <button type="button" class="password-toggle" data-target="password" aria-label="Show password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password <span>*</span></label>
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password" required>
+                            <button type="button" class="password-toggle" data-target="confirmPassword" aria-label="Show password">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <label class="terms-row">
+                    <input type="checkbox" id="terms" required>
+                    <span>I agree to the terms and conditions. <b>*</b></span>
+                </label>
+
+            </section>
+
+            <div class="form-actions">
+                <button type="reset" class="reset-button">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    Reset Form
+                </button>
+
+                <button type="submit" class="next-button">
+                    Create Account
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+        </form>
+
+        <footer class="page-footer">
+            <span><i class="fa-solid fa-shield-halved"></i> Secure Registration</span>
+            <span>School ERP Version 1.0.0</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="../JS/student-registration.js"></script>
+</body>
+</html>
