@@ -114,6 +114,13 @@ body {
     outline: none;
 }
 
+
+#login-btn{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
 /* =========================
    PASSWORD INPUT
 ========================= */
@@ -278,6 +285,18 @@ body {
 #btnsp2 {
     margin-right: 10px;
 }
+
+
+#new-registraton{
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    margin-left: 120px;
+    margin-top: 30px;
+   
+}
+
 
 /* =========================
    TABLET RESPONSIVE
