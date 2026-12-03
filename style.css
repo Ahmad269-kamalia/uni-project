@@ -10,10 +10,10 @@ body {
 }
 
 #large-box {
-    height: auto; /* Fixed 650px ki jagah auto kiya taake choti screen par content bahar na nikle */
-    min-height: 600px;
-    max-width: 430px;
+    min-height: 650px;
+    height: auto;
     width: 100%;
+    max-width: 430px;
     background-color: rgb(255, 255, 255);
     margin: auto;
     border-radius: 20px;
@@ -29,7 +29,7 @@ body {
 }
 
 #box {
-    position: absolute; 
+    position: absolute;
     left: 15px;
     top: 50%;
     transform: translateY(-50%);
@@ -64,7 +64,7 @@ body {
 }
 
 #box2 {
-    position: absolute; 
+    position: absolute;
     left: 15px;
     top: 50%;
     transform: translateY(-50%);
@@ -79,7 +79,7 @@ body {
 }
 
 #input21 {
-    height: 45px;
+    height: 40px;
     width: 100%;
     max-width: 360px;
     padding-left: 45px;
@@ -91,7 +91,7 @@ body {
 }
 
 #box3 {
-    position: absolute; 
+    position: absolute;
     left: 15px;
     top: 50%;
     transform: translateY(-50%);
@@ -106,11 +106,11 @@ body {
 }
 
 #input213 {
-    height: 45px;
+    height: 40px;
     width: 100%;
     max-width: 360px;
     padding-left: 45px;
-    padding-right: 45px; /* Taake password eye icon ke neeche text na jaye */
+    padding-right: 45px;
     font-size: 18px;
     border-radius: 10px;
     color: #475470;
@@ -119,13 +119,12 @@ body {
 }
 
 #box4 {
-    position: absolute; 
+    position: absolute;
     right: 15px;
     top: 50%;
     transform: translateY(-50%);
     color: #1c367c;
     font-size: 19px;
-    cursor: pointer;
 }
 
 #btn1 {
@@ -146,17 +145,16 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    cursor: pointer;
 }
 
 #btnsp {
-    display: inline-flex; 
-    width: 30px;           
+    display: inline-flex;
+    width: 30px;
     height: 30px;
-    border-radius: 50%;    
-    background-color: #60a5fa; 
-    justify-content: center;    
-    line-height: 24px;     
+    border-radius: 50%;
+    background-color: #60a5fa;
+    justify-content: center;
+    line-height: 24px;
     color: white;
     font-size: 22px;
     align-items: center;
@@ -165,20 +163,20 @@ body {
 
 .divider {
     display: flex;
-    align-items: center;   
+    align-items: center;
     text-align: center;
-    margin: 20px 30px;         
+    margin: 20px 30px;
 }
 
 .divider span {
-    flex: 1;               
-    height: 1px;           
-    background-color: #cbd5e1; 
+    flex: 1;
+    height: 1px;
+    background-color: #cbd5e1;
 }
 
 .divider p {
-    padding: 0 15px;       
-    color: #64748b;        
+    padding: 0 15px;
+    color: #64748b;
     font-size: 16px;
     font-weight: 500;
     margin: 0;
@@ -203,56 +201,67 @@ body {
     box-sizing: border-box;
     background-color: #f1f5f9;
     border: 1px solid #cbd5e1;
-    cursor: pointer;
 }
 
 #btnsp2 {
-    margin-right: 10px;   
+    margin-right: 10px;
 }
 
-/* =========================================
-   MEDIA QUERIES (FOR ALL DEVICES)
-   ========================================= */
-
-/* 1. Standard & Large Mobile Screens (480px aur us se neeche) */
+/* Mobile Responsive Styles (480px aur kam) */
 @media screen and (max-width: 480px) {
     body {
-        padding: 15px; /* Screen ke kinaron se thori jagah chhorne ke liye */
+        padding: 16px;
         box-sizing: border-box;
     }
 
     #large-box {
         width: 100%;
+        max-width: 100%;
         min-height: auto;
-        border-radius: 16px;
-        padding-bottom: 25px;
+        border-radius: 20px;
+        padding-bottom: 28px;
     }
 
     #head1 {
-        padding-top: 30px;
+        padding-top: 32px;
         margin-left: 20px;
         margin-right: 20px;
-        font-size: 26px;
+        font-size: 28px;
     }
 
     #para1 {
         margin-left: 20px;
         margin-right: 20px;
-        font-size: 14px;
+        font-size: 15px;
     }
 
-    #first, #input2, #input3 {
+    #first,
+    #input2,
+    #input3 {
         margin-left: 20px;
         margin-right: 20px;
         margin-top: 22px;
     }
 
-    #opti, #input21, #input213 {
+    #opti,
+    #input21,
+    #input213 {
+        width: 100%;
         max-width: 100%;
         font-size: 16px;
     }
 
-    #btn1, #btn2 {
+    #opti {
+        height: 50px;
+    }
+
+    #input21,
+    #input213 {
+        height: 44px;
+    }
+
+    #btn1,
+    #btn2 {
         width: calc(100% - 40px);
         max-width: 100%;
         margin-left: 20px;
@@ -260,9 +269,14 @@ body {
     }
 
     #btn1 {
-        margin-top: 25px;
-        height: 50px;
+        margin-top: 26px;
+        height: 52px;
         font-size: 18px;
+    }
+
+    #btn2 {
+        height: 48px;
+        font-size: 16px;
     }
 
     .divider {
@@ -270,67 +284,64 @@ body {
     }
 }
 
-/* 2. Extra Small Mobile Screens (360px aur us se neeche, jaise Galaxy Fold / old phones) */
+/* Choti Mobile Screens (360px aur kam) */
 @media screen and (max-width: 360px) {
     body {
         padding: 10px;
     }
 
     #head1 {
-        padding-top: 22px;
-        margin-left: 15px;
-        margin-right: 15px;
-        font-size: 23px;
+        padding-top: 24px;
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 24px;
     }
 
     #para1 {
-        margin-left: 15px;
-        margin-right: 15px;
-        font-size: 13px;
+        margin-left: 16px;
+        margin-right: 16px;
+        font-size: 14px;
     }
 
-    #first, #input2, #input3 {
-        margin-left: 15px;
-        margin-right: 15px;
+    #first,
+    #input2,
+    #input3 {
+        margin-left: 16px;
+        margin-right: 16px;
         margin-top: 18px;
     }
 
-    #opti, #input21, #input213 {
-        height: 44px;
+    #opti,
+    #input21,
+    #input213 {
         padding-left: 40px;
         font-size: 15px;
     }
 
-    #box, #box2, #box3 {
+    #box,
+    #box2,
+    #box3 {
         left: 12px;
-        font-size: 20px;
     }
 
     #box4 {
         right: 12px;
-        font-size: 18px;
     }
 
-    #btn1, #btn2 {
-        width: calc(100% - 30px);
-        margin-left: 15px;
-        margin-right: 15px;
-        height: 46px;
+    #btn1,
+    #btn2 {
+        width: calc(100% - 32px);
+        margin-left: 16px;
+        margin-right: 16px;
         font-size: 16px;
     }
 
-    #btnsp {
-        width: 24px;
-        height: 24px;
-        font-size: 18px;
-    }
-
     .divider {
-        margin: 15px 15px;
+        margin: 16px;
     }
 }
 
-/* 3. Landscape Mode (Jab mobile ko aara / horizontal pakra jaye) */
+/* Landscape Mode */
 @media screen and (max-height: 620px) {
     body {
         align-items: flex-start;
